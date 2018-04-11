@@ -6,12 +6,16 @@ Ensure that these are installed on your server before you start.
 
 ## Getting ribbon
 In order to get *ribbon* onto your server, you have to clone the repository.
+
 `git clone https://github.com/jtpox/ribbon.git`
 
 ## Installing Dependencies
 ribbon does not come with dependencies and will not work without them.
+
 `cd ribbon` to enter the folder where you cloned *ribbon*.
+
 `npm install` to install all dependencies in *package.json*.
+
 
 ## Configuring ribbon
 For ribbon to know which database to use, open `config/database.json` and change the values to fit.
@@ -19,6 +23,7 @@ For ribbon to know which database to use, open `config/database.json` and change
 
 ## Starting ribbon
 `node ribbon.js` to start running ribbon.
+
 `pm2 start ribbon.js` to run ribbon using pm2.
 
 ## Recommendations
