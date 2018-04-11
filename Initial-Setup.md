@@ -26,5 +26,8 @@ For *ribbon* to know which database to use, open `config/database.json` and chan
 
 `pm2 start ribbon.js` to run *ribbon* using pm2.
 
+## Database Essentials
+To install the minimum database information for *ribbon* to work, visit the `<website_url>/install` to run the installation.
+
 ## Recommendations
-It will be best to run a NGINX proxy through to *ribbon*. If you do, enable `underscores_in_headers`. More information can be found [here](http://nginx.org/en/docs/http/ngx_http_core_module.html#underscores_in_headers).
+It will be best to run an NGINX proxy through to *ribbon*. If you do, enable `underscores_in_headers`. More information can be found [here](http://nginx.org/en/docs/http/ngx_http_core_module.html#underscores_in_headers).
