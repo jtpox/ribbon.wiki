@@ -3,6 +3,7 @@ Ensure that these are installed on your server before you start.
 
  1. Node.js 8 and above.
  2. MongoDB 3.6.3 and above.
+The reason for choosing these requirements is that ribbon is guaranteed to work on it.
 
 ## Getting ribbon
 In order to get *ribbon* onto your server, you have to clone the repository.
