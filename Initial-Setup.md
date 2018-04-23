@@ -13,6 +13,7 @@ In order to get *ribbon* onto your server, you have to clone the repository.
 
 ## Configuring ribbon
 For *ribbon* to know which database to use, open `config/database.json` and change the values to fit.
+
 `config/server.json` allows you to change the theme, admin theme, site name and server port that *ribbon* will use.
 
 ## Installing Dependencies and Database.
