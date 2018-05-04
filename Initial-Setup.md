@@ -9,7 +9,7 @@ The reason for choosing these requirements is that ribbon is guaranteed to work 
 ## Getting ribbon
 In order to get *ribbon* onto your server, you have to clone the repository.
 
-`git clone https://github.com/jtpox/ribbon.git`
+`git clone -b stable https://github.com/jtpox/ribbon.git`
 
 ## Configuring ribbon
 For *ribbon* to know which database to use, open `config/database.json` and change the values to fit.
