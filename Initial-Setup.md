@@ -20,9 +20,9 @@ For *ribbon* to know which database to use, open `config/database.json` and chan
 `npm run setup` will run the install.js script to write the necessary database entries for *ribbon* to start working.
 
 ## Starting ribbon
-`node ribbon.js` to start running *ribbon*.
+`node dist/ribbon.js` to start running *ribbon*.
 
-`pm2 start ribbon.js` to run *ribbon* using pm2.
+`pm2 start dist/ribbon.js` to run *ribbon* using pm2.
 
 ## Recommendations
 It will be best to run an NGINX proxy through to *ribbon*. If you do, enable `underscores_in_headers`. More information can be found [here](http://nginx.org/en/docs/http/ngx_http_core_module.html#underscores_in_headers).
