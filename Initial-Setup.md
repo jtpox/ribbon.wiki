@@ -12,9 +12,7 @@ In order to get *ribbon* onto your server, you have to clone the repository.
 `git clone -b stable https://github.com/jtpox/ribbon.git`
 
 ## Configuring ribbon
-For *ribbon* to know which database to use, open `config/database.json` and change the values to fit.
-
-`config/server.json` allows you to change the theme, admin theme, site name and server port that *ribbon* will use.
+For *ribbon* to know which database to use, open `.env` and change the values to fit.
 
 ## Installing Dependencies and Database.
 `npm run setup` will run the install.js script to write the necessary database entries for *ribbon* to start working.
