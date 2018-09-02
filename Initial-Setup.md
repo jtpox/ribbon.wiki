@@ -24,3 +24,9 @@ For *ribbon* to know which database to use, open `.env` and change the values to
 
 ## Recommendations
 It will be best to run an NGINX proxy through to *ribbon*. If you do, enable `underscores_in_headers`. More information can be found [here](http://nginx.org/en/docs/http/ngx_http_core_module.html#underscores_in_headers).
+
+For statistics to be recorded, you have to add the X-Forwarded-For header.
+```
+proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+proxy_set_header X-Forwarded-Proto $scheme;
+```
